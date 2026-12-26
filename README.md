@@ -41,3 +41,7 @@ src/data/          histórico dos concursos 1 a 3099
 - Penalidades para progressões, linhas, colunas e diagonais inteiras são definidas à mão: esses padrões quase nunca saem e não podem ser medidos.
 - Preço das apostas antes de 2009 no backtest é aproximado.
 - Cenário padrão: volume de apostas da Virada de 2025 (R$ 3,05 bi) e prêmio de R$ 1 bi.
+
+## Licença
+
+[MIT](LICENSE)
