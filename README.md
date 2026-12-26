@@ -9,6 +9,12 @@ npm test           # 28 testes do motor
 npm run build      # dist/index.html, arquivo único que abre sem servidor
 ```
 
+## Publicação
+
+Cada push na `main` roda os testes, faz o build e publica em
+https://fernanddes2.github.io/plataforma-de-simulacao-da-mega-sena/ (`.github/workflows/pages.yml`).
+Requer Settings > Pages > Source: GitHub Actions.
+
 ## Arquitetura
 
 ```
